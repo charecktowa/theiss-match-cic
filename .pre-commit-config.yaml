@@ -6,7 +6,7 @@
 # versions you commit with are not the ones CI checks.
 repos:
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.1
+    rev: v0.17.6
     hooks:
       # Check-only: no hook rewrites the code being committed.
       - id: ruff-check
@@ -33,7 +33,7 @@ repos:
         args: [--config=scraper/pyproject.toml, --check]
 
   - repo: https://github.com/pre-commit/mirrors-mypy
-    rev: v2.4.0
+    rev: v2.4.1
     hooks:
       - id: mypy
         files: ^backend/
@@ -63,14 +63,14 @@ repos:
       - id: actionlint
 
   - repo: https://github.com/python-jsonschema/check-jsonschema
-    rev: 0.38.2
+    rev: 0.39.0
     hooks:
       # Validate the workflow and Dependabot config schemas.
       - id: check-github-workflows
       - id: check-dependabot
 
   - repo: https://github.com/zizmorcore/zizmor-pre-commit
-    rev: v1.31.1
+    rev: v1.33.1
     hooks:
       # Audits the workflows for security problems, including actions that are
       # not pinned to a commit. The schema checks above validate the shape of a
